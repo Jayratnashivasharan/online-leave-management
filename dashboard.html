@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - Leave Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <h2>Welcome, <span id="userDisplay"></span></h2>
+    <ul>
+      <li><a href="apply_leave.html">Apply Leave</a></li>
+      <li><a href="leave_history.html">Leave History</a></li>
+      <li><a href="admin.html">Admin Panel</a></li>
+      <li><a href="#" onclick="logout()">Logout</a></li>
+    </ul>
+  </nav>
+
+  <section class="dashboard">
+    <h1>Dashboard</h1>
+    <p>Manage and track your leave requests easily.</p>
+    <div class="card-container">
+      <div class="card">
+        <h3>Total Leaves</h3>
+        <p id="totalLeaves">0</p>
+      </div>
+      <div class="card">
+        <h3>Approved Leaves</h3>
+        <p id="approvedLeaves">0</p>
+      </div>
+      <div class="card">
+        <h3>Pending Requests</h3>
+        <p id="pendingLeaves">0</p>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
